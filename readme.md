@@ -4,10 +4,10 @@
 
 ### Learn Computer Science, Electronics, IoT, Electrical, Mechanical & Robotics Concepts Through Interactive 3D Visualizations, Animations, and Browser Simulations
 
-[![Resources](https://img.shields.io/badge/Platforms-12%20Free%20Apps-2563EB?style=for-the-badge)](https://dilum.dev/primers)
-[![3D Visualization](https://img.shields.io/badge/Visualization-3D%20%26%20Animated-7C3AED?style=for-the-badge)](#-about-this-collection)
-[![Beginner Friendly](https://img.shields.io/badge/Level-Beginner%20Friendly-EA580C?style=for-the-badge)](#-who-should-explore-these-resources)
-[![Browser Based](https://img.shields.io/badge/Setup-100%25%20Browser--Based-16A34A?style=for-the-badge)](#-how-to-use-this-collection)
+[![Resources](https://img.shields.io/badge/Platforms-12%20Free%20Apps-2563EB?style=flat)](https://dilum.dev/primers)
+[![3D Visualization](https://img.shields.io/badge/Visualization-3D%20%26%20Animated-7C3AED?style=flat)](#-about-this-collection)
+[![Beginner Friendly](https://img.shields.io/badge/Level-Beginner%20Friendly-EA580C?style=flat)](#-who-should-explore-these-resources)
+[![Browser Based](https://img.shields.io/badge/Setup-100%25%20Browser--Based-16A34A?style=flat)](#-how-to-use-this-collection)
 
 [![Computer Science](https://img.shields.io/badge/Computer%20Science-DSA%20%7C%20OS%20%7C%20SQL%20%7C%20Networks-0EA5E9?style=flat-square)](#-computer-science--software-development)
 [![Electronics & IoT](https://img.shields.io/badge/Electronics%20%26%20IoT-Circuits%20%7C%20Arduino%20%7C%20ESP32-EF4444?style=flat-square)](#-electronics--embedded-systems)
@@ -45,8 +45,6 @@ Whether you are studying **Data Structures & Algorithms (DSA)**, **System Design
   - [11. Spark to Wheels](#11-spark-to-wheels)
 - [Robotics & Automation](#-robotics--automation)
   - [12. RoverKit](#12-roverkit)
-- [Suggested Learning Roadmap](#-suggested-learning-roadmap)
-- [Who Should Explore These Resources?](#-who-should-explore-these-resources)
 - [How to Use This Collection](#-how-to-use-this-collection)
 - [Original Developer](#-original-developer)
 - [About the Curator](#-about-the-curator)
@@ -373,10 +371,10 @@ New to engineering or unsure where to start? Follow these beginner-friendly trac
 
 **Senior Software Engineer | Creative Coder**
 
-[![Official Website](https://img.shields.io/badge/Official%20Website-dilum.dev-2563EB?style=for-the-badge)](https://dilum.dev/)
-[![Interactive Primers](https://img.shields.io/badge/Interactive%20Primers-dilum.dev%2Fprimers-7C3AED?style=for-the-badge)](https://dilum.dev/primers)
-[![AI Lab](https://img.shields.io/badge/AI%20Lab-dilum.dev%2Flab-0EA5E9?style=for-the-badge)](https://dilum.dev/lab)
-[![GitHub](https://img.shields.io/badge/GitHub-dilums-181717?style=for-the-badge&logo=github)](https://github.com/dilums)
+[![Official Website](https://img.shields.io/badge/Official%20Website-dilum.dev-2563EB?style=flat)](https://dilum.dev/)
+[![Interactive Primers](https://img.shields.io/badge/Interactive%20Primers-dilum.dev%2Fprimers-7C3AED?style=flat)](https://dilum.dev/primers)
+[![AI Lab](https://img.shields.io/badge/AI%20Lab-dilum.dev%2Flab-0EA5E9?style=flat)](https://dilum.dev/lab)
+[![GitHub](https://img.shields.io/badge/GitHub-dilums-181717?style=flat&logo=github)](https://github.com/dilums)
 
 </div>
 
@@ -396,14 +394,14 @@ All 12 interactive learning platforms featured in this repository were designed 
 
 <div align="center">
 
-### Ayush Kumar
+### Ayush
 
 **Computer Science Student | Software Developer | Open Source Enthusiast**
 
 I curated this repository so engineering and computer science students can easily find visual, 3D, and interactive learning platforms in one organized place.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ItsHardikSoni-181717?style=for-the-badge&logo=github)](https://github.com/ItsHardikSoni)
-[![Portfolio](https://img.shields.io/badge/Portfolio-developerayush.me-6C63FF?style=for-the-badge&logo=vercel)](https://developerayush.me/)
+[![GitHub](https://img.shields.io/badge/GitHub-ItsHardikSoni-181717?style=flat&logo=github)](https://github.com/ItsHardikSoni)
+[![Portfolio](https://img.shields.io/badge/Portfolio-developerayush.me-6C63FF?style=flat&logo=vercel)](https://developerayush.me/)
 
 </div>
 
@@ -424,11 +422,11 @@ Know another free interactive 3D or visual engineering learning platform? Contri
 
 ### 🌍 Learn Visually. Explore Interactively. Build Innovatively.
 
-**Curated by [Ayush Kumar](https://github.com/ItsHardikSoni) • Original Platforms by [Dilum Sanjaya](https://dilum.dev/)**
+**Curated by [Ayush](https://github.com/ItsHardikSoni) • Original Platforms by [Dilum Sanjaya](https://dilum.dev/)**
 
 <br/>
 
-[![Made for Students](https://img.shields.io/badge/Made%20for-Engineering%20Students-2563EB?style=for-the-badge)](#-who-should-explore-these-resources)
-[![Powered by Curiosity](https://img.shields.io/badge/Powered%20by-Visual%20Learning-7C3AED?style=for-the-badge)](#-about-this-collection)
+[![Made for Students](https://img.shields.io/badge/Made%20for-Engineering%20Students-2563EB?style=flat)](#-who-should-explore-these-resources)
+[![Powered by Curiosity](https://img.shields.io/badge/Powered%20by-Visual%20Learning-7C3AED?style=flat)](#-about-this-collection)
 
 </div>
