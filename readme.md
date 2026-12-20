@@ -9,11 +9,11 @@
 [![Beginner Friendly](https://img.shields.io/badge/Level-Beginner%20Friendly-EA580C?style=flat)](#-who-should-explore-these-resources)
 [![Browser Based](https://img.shields.io/badge/Setup-100%25%20Browser--Based-16A34A?style=flat)](#-how-to-use-this-collection)
 
-[![Computer Science](https://img.shields.io/badge/Computer%20Science-DSA%20%7C%20OS%20%7C%20SQL%20%7C%20Networks-0EA5E9?style=flat-square)](#-computer-science--software-development)
-[![Electronics & IoT](https://img.shields.io/badge/Electronics%20%26%20IoT-Circuits%20%7C%20Arduino%20%7C%20ESP32-EF4444?style=flat-square)](#-electronics--embedded-systems)
-[![Electrical & Automotive](https://img.shields.io/badge/Electrical%20%26%20Mechanical-Wiring%20%7C%20Automobiles-F59E0B?style=flat-square)](#-electrical--mechanical-engineering)
-[![Robotics](https://img.shields.io/badge/Robotics-3D%20Robot%20Simulator-10B981?style=flat-square)](#-robotics--automation)
-[![Creator](https://img.shields.io/badge/Created%20by-Dilum%20Sanjaya-111827?style=flat-square)](https://dilum.dev/)
+[![Computer Science](https://img.shields.io/badge/Computer%20Science-DSA%20%7C%20OS%20%7C%20SQL%20%7C%20Networks-0EA5E9?style=flat)](#-computer-science--software-development)
+[![Electronics & IoT](https://img.shields.io/badge/Electronics%20%26%20IoT-Circuits%20%7C%20Arduino%20%7C%20ESP32-EF4444?style=flat)](#-electronics--embedded-systems)
+[![Electrical & Automotive](https://img.shields.io/badge/Electrical%20%26%20Mechanical-Wiring%20%7C%20Automobiles-F59E0B?style=flat)](#-electrical--mechanical-engineering)
+[![Robotics](https://img.shields.io/badge/Robotics-3D%20Robot%20Simulator-10B981?style=flat)](#-robotics--automation)
+[![Creator](https://img.shields.io/badge/Created%20by-Dilum%20Sanjaya-111827?style=flat)](https://dilum.dev/)
 
 </div>
 
@@ -93,13 +93,11 @@ Master algorithms, distributed system design, internet protocols, cryptography, 
 
 > **Learn Data Structures & Algorithms Visually** — 🔗 [**Open Byte-Sized Algorithms**](https://byte-sized-algorithms.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/byte-sized-algorithms.gif is added)
 <div align="center">
   <a href="https://byte-sized-algorithms.vercel.app/">
     <img src="assets/byte-sized-algorithms.gif" alt="Byte-Sized Algorithms Interactive Demo" width="760" />
   </a>
 </div>
--->
 
 Understand how core data structures and algorithms behave under the hood using animated isometric diagrams, visual step-throughs, and clean code examples.
 
@@ -112,13 +110,12 @@ Understand how core data structures and algorithms behave under the hood using a
 
 > **Learn System Design & Scalable Architecture** — 🔗 [**Open Designed to Scale**](https://designed-to-scale.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/designed-to-scale.gif is added)
 <div align="center">
   <a href="https://designed-to-scale.vercel.app/">
     <img src="assets/designed-to-scale.gif" alt="Designed to Scale Interactive Demo" width="760" />
   </a>
 </div>
--->
+
 
 See how real-world backend architectures scale from a single server to serving millions of concurrent users through animated traffic and data-flow diagrams.
 
@@ -131,13 +128,11 @@ See how real-world backend architectures scale from a single server to serving m
 
 > **Explore Computer Networks & Internet Protocols** — 🔗 [**Open Protocol Explorer**](https://protocol-explorer-alpha.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/protocol-explorer.gif is added)
 <div align="center">
   <a href="https://protocol-explorer-alpha.vercel.app/">
     <img src="assets/protocol-explorer.gif" alt="Protocol Explorer Interactive Demo" width="760" />
   </a>
 </div>
--->
 
 Watch how the internet actually communicates packet by packet using interactive sequence diagrams and byte-level protocol inspectors.
 
@@ -150,13 +145,11 @@ Watch how the internet actually communicates packet by packet using interactive 
 
 > **Learn Cybersecurity & Cryptography Visually** — 🔗 [**Open Well-Kept Secrets**](https://well-kept-secrets.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/well-kept-secrets.gif is added)
 <div align="center">
   <a href="https://well-kept-secrets.vercel.app/">
     <img src="assets/well-kept-secrets.gif" alt="Well-Kept Secrets Interactive Demo" width="760" />
   </a>
 </div>
--->
 
 Explore how modern digital systems keep secrets safe — from classical ciphers to public-key cryptography and secure web communication.
 
@@ -169,13 +162,11 @@ Explore how modern digital systems keep secrets safe — from classical ciphers 
 
 > **Learn SQL & Relational Databases Interactively** — 🔗 [**Open Well-Structured Queries**](https://well-structured-queries.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/well-structured-queries.gif is added)
 <div align="center">
   <a href="https://well-structured-queries.vercel.app/">
     <img src="assets/well-structured-queries.gif" alt="Well-Structured Queries Interactive Demo" width="760" />
   </a>
 </div>
--->
 
 Learn SQL by watching database rows move, filter, sort, and join across related tables in real time as your queries run.
 
@@ -188,13 +179,11 @@ Learn SQL by watching database rows move, filter, sort, and join across related 
 
 > **Understand Operating Systems Through Visual Lessons** — 🔗 [**Open OS Visualized**](https://os-visualized.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/os-visualized.gif is added)
 <div align="center">
   <a href="https://os-visualized.vercel.app/">
     <img src="assets/os-visualized.gif" alt="OS Visualized Interactive Demo" width="760" />
   </a>
 </div>
--->
 
 Grasp how an operating system manages CPU time, memory, and concurrent processes through 55 structured, step-by-step animated lessons.
 
@@ -211,13 +200,11 @@ Experiment with virtual 3D components, breadboards, microcontrollers, sensors, a
 
 > **Learn Electronics Through an Interactive 3D Workbench** — 🔗 [**Open Electronics 101**](https://electronics-101-six.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/electronics-101.gif is added)
 <div align="center">
   <a href="https://electronics-101-six.vercel.app/">
     <img src="assets/electronics-101.gif" alt="Electronics 101 3D Demo" width="760" />
   </a>
 </div>
--->
 
 Flip switches, adjust component values, and watch live current flow and meter readings on realistic 3D electronic components.
 
@@ -230,13 +217,11 @@ Flip switches, adjust component values, and watch live current flow and meter re
 
 > **Explore ESP32 Microcontrollers & IoT in 3D** — 🔗 [**Open Learn ESP32**](https://learn-esp32.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/learn-esp32.gif is added)
 <div align="center">
   <a href="https://learn-esp32.vercel.app/">
     <img src="assets/learn-esp32.gif" alt="Learn ESP32 3D Demo" width="760" />
   </a>
 </div>
--->
 
 Interact with a 3D ESP32 board complete with a built-in code editor and serial monitor to learn microcontroller interfacing and wireless IoT concepts.
 
@@ -249,13 +234,12 @@ Interact with a 3D ESP32 board complete with a built-in code editor and serial m
 
 > **Learn Arduino Programming & Hardware Safely in 3D** — 🔗 [**Open Learn Arduino**](https://learn-arduino-red.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/learn-arduino.gif is added)
 <div align="center">
   <a href="https://learn-arduino-red.vercel.app/">
     <img src="assets/learn-arduino.gif" alt="Learn Arduino 3D Demo" width="760" />
   </a>
 </div>
--->
+
 
 Wire LEDs, buttons, sensors, and motors to a 3D Arduino Uno workbench, write code, and test circuits immediately without worrying about shorting physical parts.
 
@@ -272,13 +256,11 @@ Inspect residential power distribution and cutaway automotive mechanics in full 
 
 > **Understand Electrical Wiring & Household Power Systems in 3D** — 🔗 [**Open How It's Wired**](https://how-its-wired.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/how-its-wired.gif is added)
 <div align="center">
   <a href="https://how-its-wired.vercel.app/">
     <img src="assets/how-its-wired.gif" alt="How It's Wired 3D Demo" width="760" />
   </a>
 </div>
--->
 
 Trace how electricity safely enters a home and flows through switches, distribution boards, circuit breakers, and backup solar setups in interactive 3D.
 
@@ -291,13 +273,11 @@ Trace how electricity safely enters a home and flows through switches, distribut
 
 > **Explore Automobile Engineering in 3D** — 🔗 [**Open Spark to Wheels**](https://spark-to-wheels.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/spark-to-wheels.gif is added)
 <div align="center">
   <a href="https://spark-to-wheels.vercel.app/">
     <img src="assets/spark-to-wheels.gif" alt="Spark to Wheels 3D Demo" width="760" />
   </a>
 </div>
--->
 
 Explore dozens of animated 3D cutaway lessons showing how a car generates power and transfers it all the way to the wheels.
 
@@ -312,31 +292,17 @@ Explore dozens of animated 3D cutaway lessons showing how a car generates power 
 
 > **Build & Drive a 3D Robotic Car in Your Browser** — 🔗 [**Open RoverKit**](https://roverkit.vercel.app/)
 
-<!-- Looping Autoplay Preview (uncomment once assets/roverkit.gif is added)
 <div align="center">
   <a href="https://roverkit.vercel.app/">
     <img src="assets/roverkit.gif" alt="RoverKit 3D Robot Simulator Demo" width="760" />
   </a>
 </div>
--->
+
 
 Assemble a four-wheel robotic car step by step in 3D using an Arduino Uno or ESP32, wire its sensors and motors, and test-drive it inside the built-in browser simulator.
 
 - **Topics Covered:** Arduino Uno & ESP32 rover assembly, DC motors & motor drivers, wheels, ultrasonic obstacle sensors, servo motors, and robot programming.
 - 🎓 **Best For:** Robotics, Automation, Mechatronics, and Embedded Systems students.
-
----
-
-## 🗺️ Suggested Learning Roadmap
-
-New to engineering or unsure where to start? Follow these beginner-friendly tracks:
-
-| Track | Step 1 | Step 2 | Step 3 |
-| :--- | :--- | :--- | :--- |
-| **Software & Backend** | [Byte-Sized Algorithms](https://byte-sized-algorithms.vercel.app/) | [Well-Structured Queries](https://well-structured-queries.vercel.app/) | [Designed to Scale](https://designed-to-scale.vercel.app/) |
-| **Systems & Security** | [OS Visualized](https://os-visualized.vercel.app/) | [Protocol Explorer](https://protocol-explorer-alpha.vercel.app/) | [Well-Kept Secrets](https://well-kept-secrets.vercel.app/) |
-| **Hardware & Robotics** | [Electronics 101](https://electronics-101-six.vercel.app/) | [Learn Arduino](https://learn-arduino-red.vercel.app/) / [Learn ESP32](https://learn-esp32.vercel.app/) | [RoverKit](https://roverkit.vercel.app/) |
-| **Core Engineering** | [How It's Wired](https://how-its-wired.vercel.app/) | [Spark to Wheels](https://spark-to-wheels.vercel.app/) | — |
 
 ---
 
