@@ -367,7 +367,6 @@ All 12 interactive learning platforms featured in this repository were designed 
 I curated this repository so engineering and computer science students can easily find visual, 3D, and interactive learning platforms in one organized place.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ItsHardikSoni-181717?style=flat&logo=github)](https://github.com/ItsHardikSoni)
-[![Portfolio](https://img.shields.io/badge/Portfolio-developerayush.me-6C63FF?style=flat&logo=vercel)](https://developerayush.me/)
 
 </div>
 
