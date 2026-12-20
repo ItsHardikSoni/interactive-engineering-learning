@@ -8,7 +8,7 @@ Explore Data Structures and Algorithms (DSA), System Design, Operating Systems, 
 
 Whether you are a Computer Science student, Engineering student, developer or technology enthusiast, these free browser-based learning platforms help make complex technical concepts easier to understand.
 
-\<div align="center">
+<div align="center">
 
 &#x20; \<img src="[https://img.shields.io/badge/Resources-12-blue?style=for-the-badge](https://img.shields.io/badge/Resources-12-blue?style=for-the-badge)" alt="12 Learning Resources"/>   \<img src="[https://img.shields.io/badge/Learning-Interactive-success?style=for-the-badge](https://img.shields.io/badge/Learning-Interactive-success?style=for-the-badge)" alt="Interactive Learning"/>   \<img src="[https://img.shields.io/badge/Visualization-3D-purple?style=for-the-badge](https://img.shields.io/badge/Visualization-3D-purple?style=for-the-badge)" alt="3D Visualization"/>   \<img src="[https://img.shields.io/badge/Level-Beginner--Friendly-orange?style=for-the-badge](https://img.shields.io/badge/Level-Beginner--Friendly-orange?style=for-the-badge)" alt="Beginner Friendly"/>
 
@@ -19,7 +19,7 @@ Whether you are a Computer Science student, Engineering student, developer or te
 &#x20; \<img src="[https://img.shields.io/badge/Hands--On-Simulations-yellow?style=flat-square](https://img.shields.io/badge/Hands--On-Simulations-yellow?style=flat-square)" alt="Hands-On Simulations"/>
 &#x20; \<img src="[https://img.shields.io/badge/Free-Resources-brightgreen?style=flat-square](https://img.shields.io/badge/Free-Resources-brightgreen?style=flat-square)" alt="Free Resources"/>
 
-\</div>
+</div>
 
 ---
 
@@ -407,25 +407,25 @@ These interactive engineering learning websites are useful for:
 
 ## 🙌 Original Developer
 
-\<div align="center">
+<div align="center">
 
-&#x20; \<h2>Dilum Sanjaya\</h2>
+&#x20; <h2>Dilum Sanjaya\</h2>
 
 **Senior Software Engineer | Creative Coder**
 
-&#x20; \<a href="[https://dilum.dev/](https://dilum.dev/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Official%20Website-dilum.dev-blue?style=for-the-badge](https://img.shields.io/badge/Official%20Website-dilum.dev-blue?style=for-the-badge)" alt="Dilum Sanjaya Website"/>
-&#x20; \</a>
+&#x20; <a href="[https://dilum.dev/](https://dilum.dev/)">
+&#x20;   <img src="[https://img.shields.io/badge/Official%20Website-dilum.dev-blue?style=for-the-badge](https://img.shields.io/badge/Official%20Website-dilum.dev-blue?style=for-the-badge)" alt="Dilum Sanjaya Website"/>
+&#x20; </a>
 
-&#x20; \<a href="[https://github.com/dilums](https://github.com/dilums)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-dilums-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-dilums-181717?style=for-the-badge\&logo=github)" alt="Dilum Sanjaya GitHub"/>
-&#x20; \</a>
+&#x20; <a href="[https://github.com/dilums](https://github.com/dilums)">
+&#x20;   <img src="[https://img.shields.io/badge/GitHub-dilums-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-dilums-181717?style=for-the-badge\&logo=github)" alt="Dilum Sanjaya GitHub"/>
+&#x20; </a>
 
-&#x20; \<br/>
+&#x20; <br/>
 
 Original creator of the featured interactive educational platforms.
 
-\</div>
+</div>
 
 A special appreciation to [**Dilum Sanjaya**](https://dilum.dev/) for creating these innovative learning experiences.
 
@@ -444,7 +444,7 @@ Explore more of his projects:
 
 ## 👨‍💻 About the Curator
 
-\<div align="center">
+<div align="center">
 
 ### Ayush Kumar
 
@@ -456,11 +456,11 @@ I created this collection to help engineering students discover useful interacti
 
 My goal is to make it easier for students to find visual learning resources and understand complex technical concepts through practical exploration.
 
-&#x20; \<a href="[https://github.com/ItsHardikSoni](https://github.com/ItsHardikSoni)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>
+&#x20; <a href="[https://github.com/ItsHardikSoni](https://github.com/ItsHardikSoni)">     <img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   </a>
 
-&#x20; \<a href="[https://developerayush.me/](https://developerayush.me/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge\&logo=vercel)" alt="Portfolio"/>   \</a>
+&#x20; \<a href="[https://developerayush.me/](https://developerayush.me/)">     <img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge\&logo=vercel)" alt="Portfolio"/>   </a>
 
-\</div>
+</div>
 
 ---
 
@@ -486,7 +486,7 @@ If these resources help you understand engineering and computer science concepts
 
 Your support helps more students discover these learning platforms.
 
-\<div align="center">
+<div align="center">
 
 ### 🌍 Learn Visually. Explore Interactively. Build Innovatively.
 
@@ -494,8 +494,8 @@ Your support helps more students discover these learning platforms.
 
 **Original Learning Platforms by [Dilum Sanjaya](https://dilum.dev/)**
 
-&#x20; \<br/>
+&#x20; <br/>
 
-&#x20; \<img src="[https://img.shields.io/badge/Made%20for-Students-blue?style=for-the-badge](https://img.shields.io/badge/Made%20for-Students-blue?style=for-the-badge)" alt="Made for Students"/>   \<img src="[https://img.shields.io/badge/Powered%20by-Curiosity-purple?style=for-the-badge](https://img.shields.io/badge/Powered%20by-Curiosity-purple?style=for-the-badge)" alt="Powered by Curiosity"/>
+&#x20; <img src="[https://img.shields.io/badge/Made%20for-Students-blue?style=for-the-badge](https://img.shields.io/badge/Made%20for-Students-blue?style=for-the-badge)" alt="Made for Students"/>   <img src="[https://img.shields.io/badge/Powered%20by-Curiosity-purple?style=for-the-badge](https://img.shields.io/badge/Powered%20by-Curiosity-purple?style=for-the-badge)" alt="Powered by Curiosity"/>
 
-\</div>
+</div>
