@@ -319,7 +319,7 @@ Assemble a four-wheel robotic car step by step in 3D using an Arduino Uno or ESP
 
 ## 🚀 How to Use This Collection
 
-1. Pick your engineering track from the [Quick Platform Directory](#-quick-platform-directory).
+1. Pick your engineering track from the [Quick Platform Directory](#-quick-platform-directory) or check the branch-wise [Engineering Student Study Guide](STUDY_GUIDE.md).
 2. Open any live platform directly in your browser — no account or installation required.
 3. Interact with the 3D scenes, flip switches, edit code, and step through animations at your own pace.
 4. Combine what you learn here with university labs or personal mini-projects.
@@ -377,10 +377,18 @@ I curated this repository so engineering and computer science students can easil
 
 Know another free interactive 3D or visual engineering learning platform? Contributions are welcome!
 
+- 📖 Read the [Contribution Guidelines](CONTRIBUTING.md) before opening a Pull Request.
 - ⭐ **Star** this repository so more students can discover these tools.
 - 🔗 **Share** it with classmates, study groups, and juniors.
-- 💡 **Suggest** new interactive visual learning apps via an Issue or Pull Request.
-- 🐛 **Report** any broken URLs or suggest looping preview GIFs in `assets/`.
+- 💡 **Suggest** new interactive visual learning apps using the [Resource Issue Template](.github/ISSUE_TEMPLATE/suggest_resource.yml).
+- 🐛 **Report** broken URLs or preview issues using the [Broken Link Template](.github/ISSUE_TEMPLATE/broken_link.yml).
+- 🤝 Please follow our [Code of Conduct](CODE_OF_CONDUCT.md) and review our [Security & Link Safety Policy](SECURITY.md).
+
+---
+
+## 📄 License
+
+The curated documentation and repository structure are licensed under the [MIT License](LICENSE). All linked external learning platforms, 3D models, animations, and content remain the intellectual property of their original creator, [**Dilum Sanjaya**](https://dilum.dev/).
 
 ---
 
@@ -394,5 +402,8 @@ Know another free interactive 3D or visual engineering learning platform? Contri
 
 [![Made for Students](https://img.shields.io/badge/Made%20for-Engineering%20Students-2563EB?style=flat)](#-who-should-explore-these-resources)
 [![Powered by Curiosity](https://img.shields.io/badge/Powered%20by-Visual%20Learning-7C3AED?style=flat)](#-about-this-collection)
+[![Study Guide](https://img.shields.io/badge/Branch-Study%20Guide-0EA5E9?style=flat)](STUDY_GUIDE.md)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-16A34A?style=flat)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat)](LICENSE)
 
 </div>
