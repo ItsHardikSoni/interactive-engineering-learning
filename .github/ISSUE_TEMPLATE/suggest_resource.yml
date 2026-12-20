@@ -1,0 +1,67 @@
+name: 💡 Suggest Learning Resource
+description: Recommend a free, interactive 3D or visual engineering/CS learning website.
+title: "[Resource]: "
+labels: ["enhancement", "new-resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a new interactive learning platform for engineering students!
+
+  - type: input
+    id: platform_name
+    attributes:
+      label: Platform Name
+      placeholder: e.g., Visualgo / Electronics 101
+    validations:
+      required: true
+
+  - type: input
+    id: platform_url
+    attributes:
+      label: Live Website URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Engineering Category
+      options:
+        - Computer Science & Software Development
+        - Electronics & Embedded Systems
+        - Electrical & Mechanical Engineering
+        - Robotics & Automation
+        - Other Engineering / STEM Field
+    validations:
+      required: true
+
+  - type: input
+    id: developer
+    attributes:
+      label: Original Developer / Creator (Name & Website)
+      description: Always credit the original author of the website.
+      placeholder: e.g., Dilum Sanjaya (https://dilum.dev/)
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Why is this great for engineering students?
+      description: Describe what makes it visual, interactive, 3D, or beginner-friendly, and list key topics covered.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Quality Checklist
+      options:
+        - label: The platform is free to access in a browser without paid locks on core lessons.
+          required: true
+        - label: It uses 3D visualizations, interactive simulations, or step-by-step animations.
+          required: true
+        - label: I have verified the URL works and properly credited the original developer.
+          required: true
